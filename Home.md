@@ -18,10 +18,10 @@ Proposed Solution:
 
 # Sequences
 
-### Getting Workplace Report
+### Account creation
 
-[workplace_report.plantuml](https://github.com/andm-twc/qunionize/blob/main/doc/uml/workplace_report.plantuml)
-![Workplace Report](https://github.com/andm-twc/qunionize/blob/main/doc/uml/workplace_report.png)
+[account_creation.plantuml](https://github.com/andm-twc/qunionize/blob/main/doc/uml/account_creation.plantuml)
+![Account Creation sequence](https://github.com/andm-twc/qunionize/blob/main/doc/uml/account_creation.png)
 
 ### Level-1 Verification
 
@@ -33,7 +33,18 @@ Proposed Solution:
 [verification_level2.plantuml](https://github.com/andm-twc/qunionize/blob/main/doc/uml/verification_level2.plantuml)
 ![Level-2 Verification](https://github.com/andm-twc/qunionize/blob/main/doc/uml/verification_level2.png)
 
-### Account creation
+### Getting Workplace Report
 
-[account_creation.plantuml](https://github.com/andm-twc/qunionize/blob/main/doc/uml/account_creation.plantuml)
-![Account Creation sequence](https://github.com/andm-twc/qunionize/blob/main/doc/uml/account_creation.png)
+[workplace_report.plantuml](https://github.com/andm-twc/qunionize/blob/main/doc/uml/workplace_report.plantuml)
+![Workplace Report](https://github.com/andm-twc/qunionize/blob/main/doc/uml/workplace_report.png)
+
+# Current Challenges
+
+## Company Name/Location matching
+
+Some validation to avoid different names for the same company location should be provided by the server.
+
+## Cryptography
+
+Currently, the prototype uses libQGPGME library, based on GPGME for doing key-related operation.
+Looks like this library is not available for Android. In the future, we might have to use some other solution for cryptographic operations.
